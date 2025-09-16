@@ -123,7 +123,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="PruebaSistemes.cpp" />
+    <ClCompile Include="ProyectoEnClase.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TutorialThreads\ThreadTutorial.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
