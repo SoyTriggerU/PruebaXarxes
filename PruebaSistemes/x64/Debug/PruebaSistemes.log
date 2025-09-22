@@ -1,2 +1,5 @@
 ﻿  ProyectoEnClase.cpp
-  PruebaSistemes.vcxproj -> C:\Users\UnaiGonzalezPerez\Desktop\PruebaXarxes\x64\Debug\PruebaSistemes.exe
+C:\Users\UnaiGonzalezPerez\Desktop\Sistemes Operatius i Xarxes\PruebaXarxes\PruebaSistemes\TutorialThreads\ThreadTutorial.h(192,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'ProyectoEnClase.cpp')
+  
+  PruebaSistemes.vcxproj -> C:\Users\UnaiGonzalezPerez\Desktop\Sistemes Operatius i Xarxes\PruebaXarxes\x64\Debug\PruebaSistemes.exe
